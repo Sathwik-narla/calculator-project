@@ -1,45 +1,74 @@
-let output=document.querySelector('.output')
+let output = document.querySelector(".output")
 
-let adding=document.querySelector('.add')
-let p=document.createElement('p')
-console.log("hello jsx")
- let a=document.querySelector('.av')
-        let b=document.querySelector('.bv')
-adding.addEventListener('click',()=>{
-       
-        let sum=Number(a.value) + Number(b.value)
-        p.textContent=sum
+let a = document.querySelector(".av")
+let b = document.querySelector(".bv")
 
-        output.appendChild(p)
+document.querySelector(".add").addEventListener("click", () => {
+let result = Number(a.value) + Number(b.value)
+output.textContent = "Result: " + result
+})
+
+document.querySelector(".sub").addEventListener("click", () => {
+let result = Number(a.value) - Number(b.value)
+output.textContent = "Result: " + result
+})
+
+document.querySelector(".mul").addEventListener("click", () => {
+let result = Number(a.value) * Number(b.value)
+output.textContent = "Result: " + result
+})
+
+document.querySelector(".div").addEventListener("click", () => {
+
+if(Number(b.value) === 0){
+output.textContent = "Cannot divide by zero"
+}else{
+let result = Number(a.value) / Number(b.value)
+output.textContent = "Result: " + result
+}
 
 })
- let substract=document.querySelector('.sub')
- substract.addEventListener('click',()=>{
-//       let a=document.querySelector('.av')
-//       let b=document.querySelector('.bv')
-         let sum=Number(a.value) - Number(b.value)
-         p.textContent="The result of Subtraction is :"+sum
 
-         output.appendChild(p)
+/* SIN */
 
- })
-let multiply=document.querySelector('.mul')
-multiply.addEventListener('click',()=>{
-        let a=document.querySelector('.av')
-        let b=document.querySelector('.bv')
-        let sum=Number(a.value) * Number(b.value)
-        p.textContent=sum
+document.querySelector(".sin").addEventListener("click", () => {
 
-        output.appendChild(p)
+let radians = Number(a.value) * (Math.PI/180)
+
+let result = Math.sin(radians)
+
+output.textContent = "sin(" + a.value + ") = " + result
 
 })
-let divide=document.querySelector('.div')
-divide.addEventListener('click',()=>{
-        let a=document.querySelector('.av')
-        let b=document.querySelector('.bv')
-        let sum=Number(a.value) / Number(b.value)
-        p.textContent=sum
 
-        output.appendChild(p)
+/* COS */
+
+document.querySelector(".cos").addEventListener("click", () => {
+
+let radians = Number(a.value) * (Math.PI/180)
+
+let result = Math.cos(radians)
+
+output.textContent = "cos(" + a.value + ") = " + result
+
+})
+
+/* SQRT */
+
+document.querySelector(".sqrt").addEventListener("click", () => {
+
+let result = Math.sqrt(Number(a.value))
+
+output.textContent = "√" + a.value + " = " + result
+
+})
+
+/* CLEAR */
+
+document.querySelector(".clear").addEventListener("click", () => {
+
+a.value = ""
+b.value = ""
+output.textContent = ""
 
 })

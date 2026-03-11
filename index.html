@@ -1,34 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Scientific Calculator</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
 </head>
-<body>
-    <h2 class="text-center text-info mt-3 he">Calculator</h2>
-    
-    <div class="container">
 
-        <input class="form-control av mt-3 mx-auto" type="number" placeholder="Enter a value">
-        <input class="form-control bv mt-3" type="number" placeholder="Enter b value">
-    
-    </div>
+<body class="bg-light">
 
-    <div class="mt-3 text-center">
-   
-        <button class="btn btn-info add" >Add (+)</button>
-        <button class="btn btn-info sub" >Sub (-)</button>
-        <button class="btn btn-info mul">Multiply (*)</button>
-        <button class="btn btn-info div">Divide (/)</button>
+<h2 class="text-center text-info mt-4">Scientific Calculator</h2>
 
-    </div>
-    <div class="output container text-center fs-3 mt-10 text-success p-3">
+<div class="container mt-4" style="max-width:400px">
 
-    </div>
+<input class="form-control av mb-3" type="number" placeholder="Enter A value">
 
-    <script src="./test.js"></script>
+<input class="form-control bv mb-3" type="number" placeholder="Enter B value (optional)">
+
+<div class="text-center">
+
+<button class="btn btn-info m-1 add">Add (+)</button>
+<button class="btn btn-info m-1 sub">Subtract (-)</button>
+<button class="btn btn-info m-1 mul">Multiply (*)</button>
+<button class="btn btn-info m-1 div">Divide (/)</button>
+
+<br>
+
+<button class="btn btn-success m-1 sin">sin</button>
+<button class="btn btn-success m-1 cos">cos</button>
+<button class="btn btn-success m-1 sqrt">√ sqrt</button>
+
+<br>
+
+<button class="btn btn-danger m-2 clear">Clear</button>
+
+</div>
+
+<div class="output text-center fs-4 mt-4 text-success"></div>
+
+</div>
+
+<script src="test.js"></script>
+
 </body>
 </html>
